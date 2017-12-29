@@ -1,5 +1,3 @@
-# StreamHelpers privacy policy
-
 ## Account & Personal info
 We won't store any personal data on our servers. 
 
