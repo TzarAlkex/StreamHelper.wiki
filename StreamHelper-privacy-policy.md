@@ -6,6 +6,3 @@ We use the API from Twitch.tv to retrieve our data. We don't store any informati
 
 ## Mixer.com
 We use the API from Mixer.com to retrieve our data. We don't store any information on any server. Everything is done using Mixer's services.
-
-## Smashcast.com
-We use the API from Smashcast.tv to retrieve our data. We don't store any information on any server. Everything is done using Smashcast's services.
