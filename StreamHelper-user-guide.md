@@ -21,18 +21,27 @@ A quick explanation of the first tab:
 3. Speaks for itself.
 4. Used for debugging. Can generate a lot of data so it's usage is discouraged.
 
-### I suggest leaving these at the default settings.
+#### I suggest leaving these at the default settings. Except #3. Use autostart as much/little as you want.
 
-Let me take you through configuring and in the end watching a stream. I will use Twitch in this example but the instructions are the same for Mixer. Any important differences will be mentioned.  
+### Use with Mixer.
+
 ![Screenshot #4](./images/userguide/4.png?raw=true "Screenshot #4")
 
-Fill in your username. Note that on Twitch you may have a displayname, you can't put that in. If you are confused, just use your name as it is in the url for your page. Example=  
+Fill in your username from Mixer. Same as the URL of your profile.  
 ![Screenshot #5](./images/userguide/5.png?raw=true "Screenshot #5")
 
-Click "Get ID". If the bottom fields are updated that means it worked. If not, make sure you put your name correctly and try again.  
+Click "Get ID". If the bottom fields are updated that means it worked. If not, make sure you put your name correctly and try again.
+
 ![Screenshot #6](./images/userguide/6.png?raw=true "Screenshot #6")
 
-You can close the settings now.
+### Use with Twitch.
+
+Twitch is different in that is requires you to login. Click the button, follow the directions, etc.  
+Notice that StreamHelper doesn't request any permissions and thus can only access public data.
+
+![Screenshot #12](./images/userguide/12.png?raw=true "Screenshot #12")
+
+### You can close the settings now.
 
 Either wait, or click "Refresh" in the tray menu to immediately start getting data. Progress is shown by the tray icon changing to a "T" (for Twitch), a "M" (for Mixer) and finally turning back to normal.
 
@@ -48,8 +57,7 @@ Clicking the notification itself does not do anything.
 ![Screenshot #9](./images/userguide/9.png?raw=true "Screenshot #9")
 
 * Left click to open stream in browser (or Streamlink if installed (Mixer is currently not supported by Streamlink and will always open in browser)).
-* Ctrl+click to mark as favorite [F] (extra alarm on notifications). Ctrl-click again to ignore [i] (no notifications). Ctrl-click again to reset.
-* Vodcasts on Twitch have no notifications and are marked with [v].
+* Ctrl+click to mark as favorite "| F |" (send a notification when they come online or switches game). Ctrl-click again to reset.
 * If you have Streamlink you can shift-click to get a dialog where you can watch in other qualities and even start downloads. Use the "Play from clipboard" button if you have copied a link and want to watch/download it.  
 ![Screenshot #10](./images/userguide/10.png?raw=true "Screenshot #10")
 
@@ -61,7 +69,7 @@ Clicking the notification itself does not do anything.
 ### Some things I hope to add in the future:
 * Real actionable notifications instead of the balloon tips that Win10 just happens to display nicely (imagine clicking a notification and the video opens)!
 * Chatting. I imagine either as a built in web component or by supporting a chat application such as [Tc](http://gettc.xyz/). Possibly both seeing as Tc only support Twitch.
-* A replacement for the tray menu list. I would like to be able to show thumbnails, how long the streams have been going, status text etc in a nice way.
+* A replacement for the tray menu list. I would like to be able to show thumbnails, how long the streams have been going, status text etc. in a nice way.
 
 ### Have fun! 🐱‍💻
 
